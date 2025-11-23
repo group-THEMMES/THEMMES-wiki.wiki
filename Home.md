@@ -14,3 +14,8 @@
 | 9/3/26 | HwaYeon |
 | 16/3/26 | WonIk |
 | 23/3/26 | SeonYoung |
+
+## 2. Computer
+- THEMMES Local machine
+- Neuron
+- UNIST HPC
