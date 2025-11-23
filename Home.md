@@ -9,8 +9,8 @@
 | 19/1/26 | DongYoung |
 | 26/1/26 | SeYoung |
 | 2/2/26 | Ekaterina |
-| 2/9/26 | GiBeom |
-| 2/23/26 | HwaRang |
+| 9/2/26 | GiBeom |
+| 23/2/26 | HwaRang |
 | 9/3/26 | HwaYeon |
 | 16/3/26 | WonIk |
 | 23/3/26 | SeonYoung |
