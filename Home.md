@@ -17,5 +17,6 @@
 
 ## 2. Computer
 - THEMMES Local machine
+> tets
 - Nurion / Neuron
 - UNIST HPC
