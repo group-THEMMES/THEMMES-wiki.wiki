@@ -20,5 +20,18 @@
 > Cluster 1: CPU - 6 nodes (64 cores each)
 
 > Cluster 2: GPU - 2 nodes (1xA100, 2XH200)
-- Nurion / Neuron
+
+- Nurion
+> Korea natial supercom (CPU) 
+> After proposal is accepted. 
+
+- Neuron
+> Korea natial supercom (GPU)
+> After proposal is accepted. 
+
 - UNIST HPC
+> Dumbo (CPU+GPU(v100))
+> Pay&Usage. 
+
+> Hawk (GPU (A100))
+> Pay&Usage.
