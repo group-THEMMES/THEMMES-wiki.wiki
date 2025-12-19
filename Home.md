@@ -18,6 +18,7 @@
 ## 2. Computer
 - THEMMES Local machine
 > Cluster 1: CPU - 6 nodes (64 cores each)
+
 > Cluster 2: GPU - 2 nodes (1xA100, 2XH200)
 - Nurion / Neuron
 - UNIST HPC
