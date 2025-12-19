@@ -5,9 +5,9 @@
 | Date | Name |
 | :--- | :--- |
 | 5/1/26 | Jay |
-| 12/1/26 | Xia |
-| 19/1/26 | DongYoung |
-| 26/1/26 | SeYoung |
+| 12/1/26 | DongYoung |
+| 19/1/26 | SeYoung |
+| 26/1/26 | Xia |
 | 2/2/26 | Ekaterina |
 | 9/2/26 | GiBeom |
 | 23/2/26 | HwaRang |
