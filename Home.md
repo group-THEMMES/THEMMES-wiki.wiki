@@ -16,6 +16,7 @@
 | 23/3/26 | SeonYoung |
 
 ## 2. Computer
+(Detail usage is at Slack Computer channel for the security.)
 - THEMMES Local machine
 > Cluster 1: CPU - 6 nodes (64 cores each)
 
