@@ -15,7 +15,7 @@
 | 16/3/26 | WonIk |
 | 23/3/26 | SeonYoung |
 
-## 2. Computer
+## 2. Local Computer
 (Detail usage is at Slack Computer channel for the security.)
 - THEMMES Local machine
 > Cluster 1: CPU - 6 nodes (64 cores each)
@@ -39,18 +39,27 @@
 
 - Please use Slurm to submit your job. This is the example.
 > #!/bin/bash
+
 > #SBATCH -J test             # Job name
+
 > #SBATCH -N 1                # Num of total nodes (multinode jobs are forbidden in the local server)
+
 > #SBATCH -n 24               # Num of total processes (Please check number of cpu cores at each node)
+
 > #SBATCH -p gpucpu           # Partition name (long: cpu, gpucpu: gpu)
+
 > #SBATCH -o %x.o.%j          # %x : Job name, %j : JobId
+
 > #SBATCH -e %x.e.%j
+
 > #SBATCH --time 24:00:00     # Max time for running (up to 24x5 hours) 
+
 > #SBATCH --gres=gpu:1        # number of gpus
 
 - You can also connect to the computation node by entering this command line.
 > ssh node1, ..., ssh node8
 
+## 3. Super Computer
 - Nurion
 > Korea natial supercom (CPU) 
 > After proposal is accepted. 
