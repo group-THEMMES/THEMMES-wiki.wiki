@@ -38,8 +38,7 @@
 > Please refer to the VPN guide and fill the form. (They are pinned at the computer channel at SLACK)
 
 - Please use Slurm to submit your job. This is the example.
-> #!/bin/bash
-
+> #!/bin/bash<
 > #SBATCH -J test             # Job name
 
 > #SBATCH -N 1                # Num of total nodes (multinode jobs are forbidden in the local server)
