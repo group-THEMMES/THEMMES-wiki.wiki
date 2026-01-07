@@ -24,8 +24,11 @@
 
 - Please refer to this prompt command to find the slurm policy.
 > `sacctmgr show qos` => This will show the slurm policy. We have two groups: hpc_user & hpc_intern. 
+
 > `sacctmgr show user $USER` => This will show which group you are in.
+
 > `sinfo` => This will show the partition of the slurm system. Currently, we have 'long' and 'gpucpu' partition.
+
 > `scontrol show partition long_or_gpucpu` => This will show you the details of each partition.
 
 - Nurion
