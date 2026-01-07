@@ -33,6 +33,10 @@
 
 > `scontrol show partition long_or_gpucpu` => This will show you the details of each partition.
 
+- To connect the THEMMES server outside the campus, you have to turn on the UNIST VPN.
+> Pleae `vpn.unist.ac.kr`
+> Please refer to the VPN guide and fill the form. (They are pinned at the computer channel at SLACK)
+
 - Nurion
 > Korea natial supercom (CPU) 
 > After proposal is accepted. 
