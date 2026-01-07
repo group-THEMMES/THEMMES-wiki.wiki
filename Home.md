@@ -22,6 +22,8 @@
 
 > Cluster 2: GPU - 2 nodes (1xA100, 2XH200)
 
+> The IP and port number is pinned at the y-computer channel in SLACK.
+
 - Please refer to this prompt command to find the slurm policy.
 > `sacctmgr show qos` => This will show the slurm policy. We have two groups: hpc_user & hpc_intern. 
 
