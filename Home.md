@@ -25,6 +25,7 @@
 - Nurion
 > Korea natial supercom (CPU) 
 > After proposal is accepted. 
+> Please make your account at `https://www.ksc.re.kr/`
 
 - Neuron
 > Korea natial supercom (GPU)
