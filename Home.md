@@ -22,15 +22,8 @@
 
 > Cluster 2: GPU - 2 nodes (1xA100, 2XH200)
 
-> Please refer to this prompt command to find the slurm policy.
+- Please refer to this prompt command to find the slurm policy.
 > `sacctmgr show qos` => This will show the slurm policy. We have two groups: hpc_user & hpc_intern. 
-> This is the summary 
-      `Name   Priority  GraceTime    Preempt   PreemptExemptTime PreemptMode                                    Flags UsageThres UsageFactor       GrpTRES   GrpTRESMins GrpTRESRunMin GrpJobs GrpSubmit     GrpWall       MaxTRES MaxTRESPerNode   MaxTRESMins     MaxWall     MaxTRESPU MaxJobsPU MaxSubmitPU     MaxTRESPA MaxJobsPA MaxSubmitPA       MinTRES `
-`---------- ---------- ---------- ---------- ------------------- ----------- ---------------------------------------- ---------- ----------- ------------- ------------- ------------- ------- --------- ----------- ------------- -------------- ------------- ----------- ------------- --------- ----------- ------------- --------- ----------- ------------- `
-
-    `normal          0   00:00:00                                    cluster                                                        1.000000                                                                                                                                                                                                                      `
-  `hpc_user          0   00:00:00                                    cluster                                                        1.000000                                                                         cpu=64,node=1                               5-00:00:00                     128                    node=4                                     `
-`hpc_intern          0   00:00:00                                    cluster                                                        1.000000                                                                         cpu=64,node=1                               5-00:00:00        node=2       128                    node=6`
 > `sacctmgr show user $USER` => This will show which group you are in.
 > `sinfo` => This will show the partition of the slurm system. Currently, we have 'long' and 'gpucpu' partition.
 > `scontrol show partition long_or_gpucpu` => This will show you the details of each partition.
