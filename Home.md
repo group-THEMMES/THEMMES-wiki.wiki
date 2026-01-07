@@ -42,7 +42,7 @@
 
 > #SBATCH -J test             # Job name
 
-> #SBATCH -N 1                # Num of total nodes (multinode jobs are forbidden in the local server)
+> #SBATCH -N 1                # Num of total nodes (multinode jobs are forbidden. You may specify the node like node7 or node8)
 
 > #SBATCH -n 24               # Num of total processes (Please check number of cpu cores at each node)
 
