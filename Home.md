@@ -6,14 +6,14 @@
 | :--- | :--- |
 | 5/1/26 | Jay |
 | 12/1/26 | DongYoung |
-| 19/1/26 | SeYoung |
-| 26/1/26 | Xia |
+| 19/1/26 | Xia |
+| 26/1/26 | Seyeong |
 | 2/2/26 | GiBeom |
 | 9/2/26 | HwaRang |
 | 23/2/26 | HwaYeon |
 | 9/3/26 | WonIk |
 | 16/3/26 | Ekaterina |
-| 23/3/26 | SeonYoung |
+| 23/3/26 | SeonYeong |
 
 ## 2. Local Computer
 (Detail usage is at Slack Computer channel for the security.)
