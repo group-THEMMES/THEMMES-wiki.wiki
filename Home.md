@@ -8,12 +8,12 @@
 | 12/1/26 | DongYoung |
 | 19/1/26 | Xia |
 | 26/1/26 | Seyeong |
-| 2/2/26 | GiBeom |
-| 9/2/26 | HwaRang |
-| 23/2/26 | HwaYeon |
-| 9/3/26 | WonIk |
-| 16/3/26 | Ekaterina |
-| 23/3/26 | SeonYeong |
+| 9/2/26 | GiBeom |
+| 23/2/26 | HwaRang |
+| 9/3/26 | HwaYeon |
+| 16/3/26 | WonIk |
+| 23/3/26 | Ekaterina |
+| 30/3/26 | SeonYeong |
 
 ## 2. Local Computer
 (Detail usage is at Slack Computer channel for the security.)
