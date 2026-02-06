@@ -9,7 +9,9 @@
 | 19/1/26 | Xia |
 | 26/1/26 | Seyeong |
 | 9/2/26 | GiBeom |
-| 23/2/26 | HwaRang |
+| 25/2/26 | HwaRang |
+
+(Will be adjusted considering every member's class schedule)
 | 9/3/26 | HwaYeon |
 | 16/3/26 | WonIk |
 | 23/3/26 | Ekaterina |
