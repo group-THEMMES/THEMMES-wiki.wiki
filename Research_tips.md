@@ -1,7 +1,6 @@
 # 📘 A general guideline for paper review
 
 - Summary of the Paper Briefly explain what the paper is about in your own words. 
-
 > This shows the editor and authors that you understood the work. Key phrase: "This paper investigates the relationship between..."Key phrase: "The authors propose a new framework for..."
 
 - Overall Evaluation (Major Strengths & Weaknesses) State your general impression. 
