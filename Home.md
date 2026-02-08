@@ -10,12 +10,10 @@
 | 26/1/26 | Seyeong |
 | 9/2/26 | GiBeom |
 | 25/2/26 | HwaRang |
-
-(Will be adjusted considering every member's class schedule)
-| 9/3/26 | HwaYeon |
-| 16/3/26 | WonIk |
-| 23/3/26 | Ekaterina |
-| 30/3/26 | SeonYeong |
+| 6/3/26 | Ekaterina |
+| 13/3/26 | HwaYeon |
+| 20/3/26 | WonIk |
+| 27/3/26 | SeonYeong |
 
 ## 2. Local Computer
 (Detail usage is at Slack Computer channel for the security.)
