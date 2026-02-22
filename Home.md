@@ -1,6 +1,9 @@
 # 📘 THEMMES wiki
 [Group page](https://group-themmes.github.io/)
 
+## 0. Group calendar
+https://themmes-unist.slack.com/archives/C07PFBDBYUU/p1751264923038709
+
 ## 1. THEMMES time schedule
 | Date | Name |
 | :--- | :--- |
