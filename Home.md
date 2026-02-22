@@ -2,7 +2,7 @@
 [Group page](https://group-themmes.github.io/)
 
 ## 0. Group calendar
-https://themmes-unist.slack.com/archives/C07PFBDBYUU/p1751264923038709
+https://calendar.google.com/calendar/embed?src=prof.seungjae%40gmail.com&ctz=Asia%2FSeoul
 
 ## 1. THEMMES time schedule
 | Date | Name |
