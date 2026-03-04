@@ -1,7 +1,7 @@
 Please visit the [group page](https://group-themmes.github.io/)!
 
 ## 0. Group calendar
-Every schedule is shared at the group [calendar](https://calendar.google.com/calendar/embed?src=prof.seungjae%40gmail.com&ctz=Asia%2FSeoul)
+Every schedule is shared at the [group calendar](https://calendar.google.com/calendar/embed?src=prof.seungjae%40gmail.com&ctz=Asia%2FSeoul).
 
 ## 1. THEMMES time schedule
 | Date | Name |
