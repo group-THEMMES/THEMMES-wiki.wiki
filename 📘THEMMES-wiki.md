@@ -1,4 +1,3 @@
-# 📘 THEMMES wiki
 [Group page](https://group-themmes.github.io/)
 
 ## 0. Group calendar
