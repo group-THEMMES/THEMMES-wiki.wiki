@@ -2,9 +2,9 @@ Welcome to the THEMMES-wiki!
 
  **[0. General](https://github.com/group-THEMMES/THEMMES-wiki/wiki/0.-General)** 
 
- **[1. Computer (Server)] (https://github.com/group-THEMMES/THEMMES-wiki/wiki/1.-Computer-(server))**
+ **[1. Computer Server] (https://github.com/group-THEMMES/THEMMES-wiki/wiki/1.-Computer-Server)**
 
- **2. Research Tips** 
+ **[2. Research Tips] (https://github.com/group-THEMMES/THEMMES-wiki/wiki/2.-Research-tips)** 
 
- **3. Desk Setup** 
+ **[3. Desk Setup] (https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Desk-setup)** 
 
