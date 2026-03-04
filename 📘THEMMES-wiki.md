@@ -1,4 +1,4 @@
-[Group page](https://group-themmes.github.io/)
+Please visit the group page [Click](https://group-themmes.github.io/)!
 
 ## 0. Group calendar
 https://calendar.google.com/calendar/embed?src=prof.seungjae%40gmail.com&ctz=Asia%2FSeoul
