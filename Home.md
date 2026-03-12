@@ -8,3 +8,4 @@ Welcome to the THEMMES-wiki!
 
  **[3. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Desk-setup)** 
 
+ **[4. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Fun)** 
