@@ -10,6 +10,6 @@ Welcome to the THEMMES-wiki!
 
  **[4. Programs](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Programs)** 
 
- **[9. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/9.-Desk-setup)** 
+ **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
- **[10. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/10.-Fun)** 
+ **[9. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/9.-Fun)** 
