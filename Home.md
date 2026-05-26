@@ -8,7 +8,7 @@ Welcome to the THEMMES-wiki!
 
  **[3. Simulation Tips](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Simulation-Tips)** 
 
- **[4. Programs](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Programs)** 
+ **[4. Softwares](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Softwares)** 
 
  **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
