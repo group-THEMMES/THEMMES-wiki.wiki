@@ -4,7 +4,7 @@ Welcome to the THEMMES-wiki!
 
  **[1. Computer Server](https://github.com/group-THEMMES/THEMMES-wiki/wiki/1.-Computer-Server)**
 
- **[2. Funded projects](https://github.com/group-THEMMES/THEMMES-wiki/wiki/2.-Funded-Projects)** 
+ **[2. Funded Projects](https://github.com/group-THEMMES/THEMMES-wiki/wiki/2.-Funded-Projects)** 
 
  **[3. Simulation Tips](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Simulation-Tips)** 
 
