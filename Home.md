@@ -10,6 +10,8 @@ Welcome to the THEMMES-wiki!
 
  **[4. Softwares](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Softwares)** 
 
+ **[5. Research Papers](https://github.com/group-THEMMES/THEMMES-wiki/wiki/5.-Research-Papers)** 
+
  **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
  **[9. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/9.-Fun)** 
