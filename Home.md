@@ -6,11 +6,11 @@ Welcome to the THEMMES-wiki!
 
  **[2. Funded Projects](https://github.com/group-THEMMES/THEMMES-wiki/wiki/2.-Funded-Projects)** 
 
- **[3. Simulations and theories](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Simulation-Tips)** 
+ **[3. Simulations and theories](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Simulations-and-theories)** 
 
  **[4. Softwares](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Softwares)** 
 
- **[5. Research Papers](https://github.com/group-THEMMES/THEMMES-wiki/wiki/5.-Research-Papers)** 
+ **[5. Writing Tips](https://github.com/group-THEMMES/THEMMES-wiki/wiki/5.-Writing-Tips)** 
 
  **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
