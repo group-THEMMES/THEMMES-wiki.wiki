@@ -6,7 +6,7 @@ Welcome to the THEMMES-wiki!
 
  **[2. Funded Projects](https://github.com/group-THEMMES/THEMMES-wiki/wiki/2.-Funded-Projects)** 
 
- **[3. Simulation Tips](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Simulation-Tips)** 
+ **[3. Simulations and theories](https://github.com/group-THEMMES/THEMMES-wiki/wiki/3.-Simulation-Tips)** 
 
  **[4. Softwares](https://github.com/group-THEMMES/THEMMES-wiki/wiki/4.-Softwares)** 
 
