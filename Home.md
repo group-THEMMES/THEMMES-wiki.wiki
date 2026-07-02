@@ -12,6 +12,8 @@ Welcome to the THEMMES-wiki!
 
  **[5. Writing Tips](https://github.com/group-THEMMES/THEMMES-wiki/wiki/5.-Writing-Tips)** 
 
+ **[6. Build programs](https://github.com/group-THEMMES/THEMMES-wiki/wiki/6.-Build-Programs)** 
+
  **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
  **[9. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/9.-Fun)** 
