@@ -14,6 +14,8 @@ Welcome to the THEMMES-wiki!
 
  **[6. Build programs](https://github.com/group-THEMMES/THEMMES-wiki/wiki/6.-Build-Programs)** 
 
+ **[7. Running Jupyter using calculation node via VScode](https://github.com/group-THEMMES/THEMMES-wiki/wiki/7.-Running-Jupyter-using-calculation-node-via-VScode)**
+
  **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
  **[9. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/9.-Fun)** 
