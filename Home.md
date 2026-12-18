@@ -19,3 +19,5 @@ Welcome to the THEMMES-wiki!
  **[8. Desk Setup](https://github.com/group-THEMMES/THEMMES-wiki/wiki/8.-Desk-setup)** 
 
  **[9. Fun](https://github.com/group-THEMMES/THEMMES-wiki/wiki/9.-Fun)** 
+
+ **[10. Internship](https://github.com/group-THEMMES/THEMMES-wiki/wiki/10.-Internship)** 
